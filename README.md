@@ -9,20 +9,16 @@
 
 ## 🚀 Features
 
-- **🧠 Natural Language Processing**: Convert everyday language to precise shell commands
-- **🔒 Multi-Layer Security**: Comprehensive validation and safety checks
-- **🖥️ Cross-Platform Support**: Windows (PowerShell), Linux (Bash), and macOS
-- **⚡ Real-time Execution**: Interactive command confirmation and execution
-- **🎯 OS-Aware Commands**: Generates platform-specific commands automatically
-- **📊 Rich Terminal UI**: Beautiful, syntax-highlighted interface
-- **🔄 LangGraph Workflow**: Sophisticated AI orchestration pipeline
+- **Natural Language Processing**: Convert everyday language to precise shell commands
+- **Multi-Layer Security**: Comprehensive validation and safety checks
+- **Cross-Platform Support**: Windows (PowerShell), Linux (Bash), and macOS
+- **Real-time Execution**: Interactive command confirmation and execution
+- **OS-Aware Commands**: Generates platform-specific commands automatically
+- **Rich Terminal UI**: Beautiful, syntax-highlighted interface
+- **LangGraph Workflow**: Sophisticated AI orchestration pipeline
 
-## 📸 Screenshots
 
-### Command Interface
-![CLI Interface](images/cli.jpg)
-
-### Usage Example
+## Usage Example
 ![Usage Example](images/example.jpg)
 
 ## 🏗️ Architecture
